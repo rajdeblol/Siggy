@@ -1,0 +1,19 @@
+.app-main {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.content-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: calc(100vh - 65px);
+    /* Minus header */
+    overflow: hidden;
+}
